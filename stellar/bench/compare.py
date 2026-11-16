@@ -18,6 +18,8 @@ from pathlib import Path
 from typing import Any
 
 
+import utils.transport
+import utils.session
 DIMENSIONS = [
     "instructions",
     "mem_bytes",
